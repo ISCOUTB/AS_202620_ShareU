@@ -37,7 +37,7 @@ jobs:
 
       - name: Publicar reporte JUnit
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: pytest-report
           path: pytest-report.xml
@@ -81,7 +81,7 @@ jobs:
 
       - name: Publicar resultado de npm audit
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: npm-audit
           path: app/frontend/npm-audit.json
@@ -112,7 +112,7 @@ jobs:
 
       - name: Publicar artefactos de medición
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: medicion-s14
           path: docs/evidencia/mediciones/ci-s14.*
